@@ -1,0 +1,15 @@
+---
+title: "ARBT567"
+date: 2026-09-01
+date-format: short
+---
+
+## Course Name
+Methods of Knowledge Translation (fictional course).
+
+
+## Projects Completed
+This is a fictional course with fictional project summaries.
+
+- Deliverable 1: Produced a conference-level poster summarizing the directed studies project.
+- Deliverable 2: Presented the directed studies project to an audience of peers.

@@ -2,9 +2,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "STAT545AssignmentB4",
+    "title": "STAT545 Assignment B4 Website Profile",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "WarningWARNING: FICTIONAL CONTENT\n\n\n\nThis webpage was generated solely for the purpose of UBC STAT545B Assignment B4. Any and/or all content on this Quarto website may or may not be fictional.\nGraduate student at the University of British Columbia"
   },
   {
     "objectID": "about.html",
@@ -12,5 +12,145 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "courses.html#past-courses",
+    "href": "courses.html#past-courses",
+    "title": "Courses",
+    "section": "Past Courses",
+    "text": "Past Courses"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "STAT545 Assignment B4 Website Profile",
+    "section": "Education",
+    "text": "Education\nBachelor of Science, University of British Columbia | 2024"
+  },
+  {
+    "objectID": "courses/current_courses.html",
+    "href": "courses/current_courses.html",
+    "title": "Current Courses",
+    "section": "",
+    "text": "List of courses in-progress\n\n\n\n\n\n\n\n\nCourse Code\nCourse Name\nCredits\n\n\n\n\nSTAT545B\nExploratory Data Analysis B\n3\n\n\nBIOL425\nBiomechanics\n3\n\n\nSPPH302\nTopics in Health Informatics for Health/Life Sciences Students\n3",
+    "crumbs": [
+      "Current Courses"
+    ]
+  },
+  {
+    "objectID": "courses/current_courses.html#current-courses",
+    "href": "courses/current_courses.html#current-courses",
+    "title": "Current Courses",
+    "section": "",
+    "text": "STAT545B",
+    "crumbs": [
+      "Current Courses"
+    ]
+  },
+  {
+    "objectID": "courses/past_courses.html",
+    "href": "courses/past_courses.html",
+    "title": "Past Courses",
+    "section": "",
+    "text": "Courses completed with links to course project summaries.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nTitle\n\n\n\nDate\n\n\n\n\n\n\n\n\nARBT567\n\n\nSep 1, 2026\n\n\n\n\n\n\nSTAT545A\n\n\nNov 10, 2026\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Past Courses"
+    ]
+  },
+  {
+    "objectID": "courses/past_courses.html#past-courses",
+    "href": "courses/past_courses.html#past-courses",
+    "title": "Past Courses",
+    "section": "",
+    "text": "STAT545A",
+    "crumbs": [
+      "Past Courses"
+    ]
+  },
+  {
+    "objectID": "courses/current_courses.html#list-of-courses-currently-studying",
+    "href": "courses/current_courses.html#list-of-courses-currently-studying",
+    "title": "Current Courses",
+    "section": "",
+    "text": "STAT545B",
+    "crumbs": [
+      "Current Courses"
+    ]
+  },
+  {
+    "objectID": "courses/past_courses.html#list-of-courses-completed",
+    "href": "courses/past_courses.html#list-of-courses-completed",
+    "title": "Past Courses",
+    "section": "",
+    "text": "STAT545A",
+    "crumbs": [
+      "Past Courses"
+    ]
+  },
+  {
+    "objectID": "courses/current_courses.html#list-of-courses-in-progress",
+    "href": "courses/current_courses.html#list-of-courses-in-progress",
+    "title": "Current Courses",
+    "section": "",
+    "text": "Course Code\nCourse Name\nCredits\n\n\n\n\nSTAT545B\nExploratory Data Analysis B\n3\n\n\nBIOL425\nBiomechanics\n3\n\n\nSPPH302\nTopics in Health Informatics for Health/Life Sciences Students\n3",
+    "crumbs": [
+      "Current Courses"
+    ]
+  },
+  {
+    "objectID": "pastCourse_listing/ARBT567_listing.html",
+    "href": "pastCourse_listing/ARBT567_listing.html",
+    "title": "ARBT567",
+    "section": "",
+    "text": "Methods of Knowledge Translation (fictional course)."
+  },
+  {
+    "objectID": "pastCourse_listing/ARBT567_listing.html#projects-completed",
+    "href": "pastCourse_listing/ARBT567_listing.html#projects-completed",
+    "title": "ARBT567",
+    "section": "Projects Completed",
+    "text": "Projects Completed\nThis is a fictional course with fictional project summaries.\n\nDeliverable 1: Produced a conference-level poster summarizing the directed studies project.\nDeliverable 2: Presented the directed studies project to an audience of peers."
+  },
+  {
+    "objectID": "pastCourse_listing/STAT545A_listing.html",
+    "href": "pastCourse_listing/STAT545A_listing.html",
+    "title": "STAT545A",
+    "section": "",
+    "text": "Exploratory Data Analysis A."
+  },
+  {
+    "objectID": "pastCourse_listing/STAT545A_listing.html#projects-completed",
+    "href": "pastCourse_listing/STAT545A_listing.html#projects-completed",
+    "title": "STAT545A",
+    "section": "Projects Completed",
+    "text": "Projects Completed\n\nProject 1: Collaborated with peers using GitHub.\nProject 2A: Explored provided datasets and produced analysis hypotheses.\nProject 2B: Completed the analysis described in Project 2A."
+  },
+  {
+    "objectID": "pastCourse_listing/ARBT567_listing.html#summary",
+    "href": "pastCourse_listing/ARBT567_listing.html#summary",
+    "title": "ARBT567",
+    "section": "",
+    "text": "This is a fictional course with a fictional course summary. Explore scientific communication methods."
+  },
+  {
+    "objectID": "pastCourse_listing/STAT545A_listing.html#summary",
+    "href": "pastCourse_listing/STAT545A_listing.html#summary",
+    "title": "STAT545A",
+    "section": "",
+    "text": "Explore data analysis using R."
+  },
+  {
+    "objectID": "pastCourse_listing/STAT545A_listing.html#course-name",
+    "href": "pastCourse_listing/STAT545A_listing.html#course-name",
+    "title": "STAT545A",
+    "section": "",
+    "text": "Exploratory Data Analysis A."
+  },
+  {
+    "objectID": "pastCourse_listing/ARBT567_listing.html#course-name",
+    "href": "pastCourse_listing/ARBT567_listing.html#course-name",
+    "title": "ARBT567",
+    "section": "",
+    "text": "Methods of Knowledge Translation (fictional course)."
   }
 ]

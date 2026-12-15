@@ -1,0 +1,11 @@
+---
+title: "Past Courses"
+listing:
+  type: table
+  contents:
+    - ../pastCourse_listing/STAT545A_listing.qmd
+    - ../pastCourse_listing/ARBT567_listing.qmd
+  fields: [title,date]
+---
+
+Courses completed with links to course project summaries.

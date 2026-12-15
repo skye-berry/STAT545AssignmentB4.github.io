@@ -1,11 +1,25 @@
 ---
-title: "STAT545AssignmentB4"
+title: "STAT545 Assignment B4 Website Profile"
+about:
+  template: jolla
+  image: images/leaf.png
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/skye-berry
 ---
 
-This is a Quarto website.
+::: {.callout-warning}
+## WARNING: FICTIONAL CONTENT
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+This webpage was generated solely for the purpose of UBC STAT545B Assignment B4. 
+Any and/or all content on this Quarto website may or may not be fictional.
 
-```{r}
-1 + 1
-```
+:::
+
+*Graduate student at the University of British Columbia*
+
+
+## Education
+
+Bachelor of Science, University of British Columbia | 2024

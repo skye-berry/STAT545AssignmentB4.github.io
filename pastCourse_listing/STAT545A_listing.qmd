@@ -1,0 +1,15 @@
+---
+title: "STAT545A"
+date: 2026-11-10
+date-format: short
+---
+
+## Course Name
+Exploratory Data Analysis A.
+
+
+## Projects Completed
+
+- Project 1: Collaborated with peers using GitHub.
+- Project 2A: Explored provided datasets and produced analysis hypotheses.
+- Project 2B: Completed the analysis described in Project 2A.

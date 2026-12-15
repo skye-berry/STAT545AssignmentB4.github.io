@@ -1,0 +1,12 @@
+---
+title: "Current Courses"
+---
+
+### List of courses in-progress
+
+| Course Code | Course Name                                                    | Credits |
+|:------------|:---------------------------------------------------------------|:--------|
+| STAT545B    | Exploratory Data Analysis B                                    | 3       |
+| BIOL425     | Biomechanics                                                   | 3       |
+| SPPH302     | Topics in Health Informatics for Health/Life Sciences Students | 3       |
+

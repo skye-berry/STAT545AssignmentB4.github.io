@@ -3,17 +3,32 @@ project:
   output-dir: docs
 
 website:
-  title: "STAT545AssignmentB4"
+  title: "STAT545 Assignment B4 Website Profile"
+  favicon: images/leaf.png
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: " "
+        icon: house-door-fill
+      - sidebar:courses
+
+
+  sidebar:
+  - id: courses
+    title: "Courses"
+    style: "docked"
+    background: light
+    collapse-level: 2
+    contents:
+      - courses/current_courses.qmd
+      - courses/past_courses.qmd
 
 format:
   html:
     theme:
-      - cosmo
+      - lux
       - brand
     css: styles.css
     toc: true
