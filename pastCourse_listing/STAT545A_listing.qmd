@@ -5,7 +5,7 @@ date-format: short
 ---
 
 ## Course Name
-Exploratory Data Analysis A.
+Exploratory Data Analysis Part I.
 
 
 ## Projects Completed

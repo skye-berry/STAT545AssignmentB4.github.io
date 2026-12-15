@@ -32,7 +32,7 @@
     "href": "courses/current_courses.html",
     "title": "Current Courses",
     "section": "",
-    "text": "List of courses in-progress\n\n\n\n\n\n\n\n\nCourse Code\nCourse Name\nCredits\n\n\n\n\nSTAT545B\nExploratory Data Analysis B\n3\n\n\nBIOL425\nBiomechanics\n3\n\n\nSPPH302\nTopics in Health Informatics for Health/Life Sciences Students\n3",
+    "text": "List of courses in-progress\n\n\n\n\n\n\n\n\nCourse Code\nCourse Name\nCredits\n\n\n\n\nSTAT545B\nExploratory Data Analysis Part II\n3\n\n\nBIOL425\nBiomechanics\n3\n\n\nSPPH302\nTopics in Health Informatics for Health/Life Sciences Students\n3",
     "crumbs": [
       "Current Courses"
     ]
@@ -116,7 +116,7 @@
     "href": "pastCourse_listing/STAT545A_listing.html",
     "title": "STAT545A",
     "section": "",
-    "text": "Exploratory Data Analysis A."
+    "text": "Exploratory Data Analysis Part I."
   },
   {
     "objectID": "pastCourse_listing/STAT545A_listing.html#projects-completed",
@@ -144,7 +144,7 @@
     "href": "pastCourse_listing/STAT545A_listing.html#course-name",
     "title": "STAT545A",
     "section": "",
-    "text": "Exploratory Data Analysis A."
+    "text": "Exploratory Data Analysis Part I."
   },
   {
     "objectID": "pastCourse_listing/ARBT567_listing.html#course-name",
